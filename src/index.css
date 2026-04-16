@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pp-bg: #FAF9F8;
+  --color-pp-primary: #F02D00;
+  --color-pp-secondary: #B32200;
+  --color-pp-accent: #F02D00;
+  --color-pp-border: #E5E1DE;
+  --color-pp-text-main: #1A1A1A;
+  --color-pp-text-light: #5A5A5A;
+  --color-domestika: #F02D00;
+  --color-domestika-dark: #B32200;
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Outfit", "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-pp-bg text-pp-text-main antialiased;
+  }
+}
+
+@layer utilities {
+  .pp-card {
+    @apply bg-white border border-pp-border rounded-lg shadow-sm p-6;
+  }
+  .pp-section-title {
+    @apply text-[12px] text-pp-text-light uppercase font-extrabold border-b-2 border-pp-bg pb-2 mb-4;
+  }
+  .pp-step {
+    @apply flex items-center gap-3 p-3 bg-pp-bg rounded-md border-l-4 border-pp-secondary text-sm font-semibold;
+  }
+}
